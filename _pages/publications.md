@@ -12,6 +12,11 @@ redirect_from:
 
 (* indicates corresponding author, + indicates equal contribution)
 
+50. **UniAG: Localized Spatio-Texture Correlation Modeling for Few-Shot Anomaly Generation and Inspection**  
+    G. Tao, T. Jiang, T. Wang, Y-D. Zheng, Y. Tai, L. Tong,  
+    *International Journal of Computer Vision (IJCV), 2024.*  
+    [PDF]()
+    
 49. **World-Model-Inspired Flicker State Modeling for Burst Flicker Removal**  
     B. Tang, T. Wang, X. Yu, W. Luo, K. Zhang, B. Li, M. Zhang  
     *Proc. of Neural Information Processing Systems (NeurIPS), 2026.*  
