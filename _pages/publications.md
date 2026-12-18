@@ -13,7 +13,7 @@ redirect_from:
 (* indicates corresponding author, + indicates equal contribution)
 
 50. **UniAG: Localized Spatio-Texture Correlation Modeling for Few-Shot Anomaly Generation and Inspection**  
-    G. Tao, T. Jiang, T. Wang, Y-D. Zheng, Y. Tai, L. Tong,  
+    G. Tao, T. Jiang, T. Wang, Y-D. Zheng, Y. Tai, T. Lu,  
     *International Journal of Computer Vision (IJCV), 2024.*  
     [PDF]()
     
