@@ -29,6 +29,8 @@ I am interested in several topics in computer vision and machine learning. Speci
 
 
 # 🔥 News
+- *2026.12*: 🎉 One paper was accepted by ICLR 2026 (multimodal understanding and generation).
+- *2026.12*: 🎉 One paper was accepted by IJCV (few-shot anomaly generation and inspection).
 - *2026.09*: 🎉 One paper was accepted by NeurIPS 2026 (world model for burst flicker removal).
 - *2026.08*: 🎉 One paper was accepted by NN (adverse weather image restoration survey).
 - *2026.07*: 🎉 One paper was accepted by TCSVT (document image restoration).
@@ -93,7 +95,7 @@ ACM Computing Surveys (CSUR), 2026.
 
 **T. Wang**, P. Xia, B. Tang, J. Chen, K. Zhang, B. Li
 
-Proc. of European Conference on Computer Vision (ECCV), 2026.
+Proc. of the European Conference on Computer Vision (ECCV), 2026.
 
 [**PDF**]() [**Code**]()
 - A new FSR benchmark and a Mamba-based backbone for FSR.
