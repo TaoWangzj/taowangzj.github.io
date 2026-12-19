@@ -88,6 +88,20 @@ ACM Computing Surveys (CSUR), 2026.
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge"> </div><img src='images/UniOwl.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[UniOwl: Bridging Multimodal Understanding and Generation with Adaptive Conditioning]()
+
+**T. Wang**, G. Shi, B. Tang, P. Xia, J. Chen, T. Lu, B. Li
+
+Proc. of the International Conference on Learning Representations (ICLR), 2026.
+
+[**PDF**]() [**Code**]()
+- A new FSR benchmark and a Mamba-based backbone for FSR.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge"> </div><img src='images/GLASNet.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -97,7 +111,7 @@ ACM Computing Surveys (CSUR), 2026.
 
 Proc. of the European Conference on Computer Vision (ECCV), 2026.
 
-[**PDF**]() [**Code**]()
+[**PDF**](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8685.pdf) [**Code**]()
 - A new FSR benchmark and a Mamba-based backbone for FSR.
 </div>
 </div>
@@ -110,7 +124,7 @@ Proc. of the European Conference on Computer Vision (ECCV), 2026.
 
 **T. Wang**, P. Xia, B. Li, P. Jiang, Z. Kong, K. Zhang, T. Lu, W. Luo
 
-Proc. of International Conference on Computer Vision (ICCV), 2025.
+Proc. of the International Conference on Computer Vision (ICCV), 2025.
 
 [**PDF**](https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_MOERL_When_Mixture-of-Experts_Meet_Reinforcement_Learning_for_Adverse_Weather_Image_ICCV_2025_paper.pdf) [**Code**]()
 - A general backbone with RL for image restoration in adverse weather conditions.
