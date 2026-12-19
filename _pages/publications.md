@@ -41,7 +41,7 @@ redirect_from:
 46. **Fair and Faithful: A Diffusion-Enhanced Dataset and Hybrid State-Space Mamba for Face Super-Resolution**  
     T. Wang, P. Xia, B. Tang, J. Chen, K. Zhang, B. Li  
    *Proc. of the European Conference on Computer Vision (ECCV), 2026.*  
-   [PDF]() [Code]()
+   [PDF](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8685.pdf) [Code]()
 
 45. **UHDRes: Ultra-High-Definition Image Restoration via Dual-domain Decoupled Spectral Modulation**  
     S. Zhao, W. Lu, B. Wang, T. Wang, K. Zhang, H. Zhao  
@@ -76,12 +76,12 @@ redirect_from:
 39. **Evolutionary Multi-Agent Collaboration for Real-World Video Face Restoration**  
    B. Tang, T. Wang, M. Zhang, X. Yu, J. Chen, B. Li, K. Zhang  
    *Proc. of IEEE Conference on Computer Vision and Pattern Recognition‌ (CVPR), 2026.*  
-   [PDF]() [Code]()
+   [PDF](https://openaccess.thecvf.com/content/CVPR2026F/papers/Tang_Evolutionary_Multi-Agent_Collaboration_for_Real-World_Video_Face_Restoration_CVPRF_2026_paper.pdf) [Code]()
 
 38. **Bayesian Decomposition and Semantic Completion for Few-shot Semantic Segmentation**  
    G. Shi, Y. Wu, W. Zhu, T. Wang, H. Zhang, B. Li, T. Lu  
    *Proc. of IEEE Conference on Computer Vision and Pattern Recognition‌ (CVPR), 2026.*  
-   [PDF]() [Code]()
+   [PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Shi_Bayesian_Decomposition_and_Semantic_Completion_for_Few-shot_Semantic_Segmentation_CVPR_2026_paper.pdf) [Code]()
 
 37. **CorrMoE: Mixture of Experts with De-stylization Learning for Cross-Scene and Cross-Domain Correspondence Pruning**  
    P. Xia, T. Tang, W. Zhu, D. Zhao, J. Ke, K. Zhang, T. Lu, T. Wang  
@@ -91,7 +91,7 @@ redirect_from:
 36. **MOERL: When Mixture-of-Experts Meet Reinforcement Learning for Adverse Weather Image Restoration**  
    T. Wang, P. Xia, B. Li, P. Jiang, Z. Kong, K. Zhang, T. Lu, W. Luo  
    *Proc. of International Conference on Computer Vision, 2025.*  
-   [PDF](#) [Code](#)
+   [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_MOERL_When_Mixture-of-Experts_Meet_Reinforcement_Learning_for_Adverse_Weather_Image_ICCV_2025_paper.pdf) [Code](#)
 
 35. **MaterialMVP: Illumination-Invariant Material Generation via Multi-view PBR Diffusion**  
    Z. He, M. Yang, S. Yang, Y. Tang, T. Wang, K. Zhang, G. Chen, Y. Liu, J. Jiang, C. Guo, W. Luo  
@@ -101,7 +101,7 @@ redirect_from:
 34. **DAM-VSR: Disentanglement of Appearance and Motion for Video Super-Resolution**  
    Z. Kong, L. Li, Y. Zhang, F. Gao, S. Yang, T. Wang, K. Zhang, Z. Kang, X. Wei, G. Chen, W. Luo  
    *ACM SIGGRAPH, 2025.*  
-   [PDF](#) [Code](https://kongzhecn.github.io/projects/dam-vsr/)
+   [PDF](https://dl.acm.org/doi/full/10.1145/3721238.3730699) [Code](https://kongzhecn.github.io/projects/dam-vsr/)
 
 33. **LLDiffusion: Learning Degradation Representations in Diffusion Models for Low-Light Image Enhancement**  
    T. Wang, K. Zhang, Y. Zhang, W. Luo, B. Stenger, T. Lu, TK. Kim, W. Liu  
