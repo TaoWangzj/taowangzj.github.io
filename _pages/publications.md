@@ -12,9 +12,15 @@ redirect_from:
 
 (* indicates corresponding author, + indicates equal contribution)
 
+
+51. **UniOwl: Bridging Multimodal Understanding and Generation with Adaptive Conditioning**  
+    G. Tao, T. Jiang, T. Wang, Y-D. Zheng, Y. Tai, T. Lu,  
+    *Proc. of the International Conference on Learning Representations (ICLR), 2027.*  
+    [PDF](https://openreview.net/pdf?id=LcOkxPiWv4)
+    
 50. **UniAG: Localized Spatio-Texture Correlation Modeling for Few-Shot Anomaly Generation and Inspection**  
     G. Tao, T. Jiang, T. Wang, Y-D. Zheng, Y. Tai, T. Lu,  
-    *International Journal of Computer Vision (IJCV), 2024.*  
+    *International Journal of Computer Vision (IJCV), 2026.*  
     [PDF]()
     
 49. **World-Model-Inspired Flicker State Modeling for Burst Flicker Removal**  
@@ -34,7 +40,7 @@ redirect_from:
 
 46. **Fair and Faithful: A Diffusion-Enhanced Dataset and Hybrid State-Space Mamba for Face Super-Resolution**  
     T. Wang, P. Xia, B. Tang, J. Chen, K. Zhang, B. Li  
-   *Proc. of the 19th European Conference on Computer Vision (ECCV), 2026.*  
+   *Proc. of the European Conference on Computer Vision (ECCV), 2026.*  
    [PDF]() [Code]()
 
 45. **UHDRes: Ultra-High-Definition Image Restoration via Dual-domain Decoupled Spectral Modulation**  
