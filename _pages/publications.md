@@ -26,17 +26,17 @@ redirect_from:
 49. **World-Model-Inspired Flicker State Modeling for Burst Flicker Removal**  
     B. Tang, T. Wang, X. Yu, W. Luo, K. Zhang, B. Li, M. Zhang  
     *Proc. of Neural Information Processing Systems (NeurIPS), 2026.*  
-    [PDF]()
+    [PDF](https://openreview.net/pdf?id=sc5SUE0LJN) [Code]()
     
 48. **Deep Image Restoration in Adverse Weather: A Survey**  
     Z. Song, R. Li, Z. Zhang, T. Wang, J. Lu, X. Yu, K. Zhang  
    *Neural Networks, 2026.*  
-   [PDF]() [Code]()
+   [PDF](https://www.sciencedirect.com/science/article/pii/S0893608026009305) [Code]()
 
-47. **UHDRes: ultra-high-definition image restoration via dual-domain decoupled spectral modulation**  
+47. **UHDRes: Ultra-High-Definition Image Restoration via Dual-domain Decoupled Spectral Modulation**  
     S. Zhao, W. Lu, B. Wang, T. Wang, K. Zhang, H. Zhao  
    *IEEE Trans. on Circuits and Systems for Video Technology (TCSVT), 2026.*  
-   [PDF]() [Code]()
+   [PDF](https://arxiv.org/pdf/2511.05009) [Code](https://github.com/funnyWang-Echoes/EchoSR)
 
 46. **Fair and Faithful: A Diffusion-Enhanced Dataset and Hybrid State-Space Mamba for Face Super-Resolution**  
     T. Wang, P. Xia, B. Tang, J. Chen, K. Zhang, B. Li  
