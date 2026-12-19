@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am working on low-level vision and multimodal generation. Previously, I was a Senior Researcher at [BlueImage Lab](https://github.com/vivoCameraResearch), vivo Mobile Communication Co., Ltd., from September 2025 to November 2026. Before that, I received my Ph.D. degree from the School of Computer Science, Nanjing University (NJU) in 2025, under the supervision of Prof. [Tong Lu](https://cs.nju.edu.cn/lutong/). From September 2024 to March 2025, I worked as an academic intern at BlueImage Lab. I have published 40+ peer-reviewed papers in top-tier journals and conferences, such as TPAMI, IJCV, TIP, CSUR, CVPR, ICCV, ECCV, NeurIPS, SIGGRAPH, AAAI, IJCAI, ACM MM, and ACL. I also serve as a reviewer for TPAMI, TIP, CVPR, ICCV, ECCV, NeurIPS, SIGGRAPH, ICLR, AAAI, and IJCAI.
+I am working on low-level vision and multimodal generation. Previously, I was a Senior Researcher at [BlueImage Lab](https://github.com/vivoCameraResearch), vivo Mobile Communication Co., Ltd., from September 2025 to November 2026. Before that, I received my Ph.D. degree from the School of Computer Science, Nanjing University (NJU) in 2025, under the supervision of Prof. [Tong Lu](https://cs.nju.edu.cn/lutong/). From September 2024 to March 2025, I worked as an academic intern at BlueImage Lab. I have published 40+ peer-reviewed papers in top-tier journals and conferences, such as TPAMI, IJCV, TIP, CSUR, CVPR, ICCV, ECCV, NeurIPS, SIGGRAPH, ICLR, AAAI, IJCAI, ACM MM, and ACL. I also serve as a reviewer for TPAMI, TIP, CVPR, ICCV, ECCV, NeurIPS, SIGGRAPH, ICLR, AAAI, and IJCAI.
 
 
 
