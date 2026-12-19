@@ -95,7 +95,7 @@ ACM Computing Surveys (CSUR), 2026.
 
 **T. Wang**, G. Shi, B. Tang, P. Xia, J. Chen, T. Lu, B. Li
 
-Proc. of the International Conference on Learning Representations (ICLR), 2026.
+Proc. of the International Conference on Learning Representations (ICLR), 2027.
 
 [**PDF**](https://openreview.net/pdf?id=LcOkxPiWv4) [**Code**]()
 - A unified model for image understanding and generation with adaptive conditioning.
