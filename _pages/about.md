@@ -29,6 +29,7 @@ I am interested in several topics in computer vision and machine learning. Speci
 
 
 # 🔥 News
+- *2026.12*: 🎉 One paper was accepted by TPAMI (deep image restoration survey).
 - *2026.12*: 🎉 One paper was accepted by ICLR 2026 (multimodal understanding and generation).
 - *2026.12*: 🎉 One paper was accepted by IJCV (few-shot anomaly generation and inspection).
 - *2026.09*: 🎉 One paper was accepted by NeurIPS 2026 (world model for burst flicker removal).
