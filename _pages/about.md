@@ -89,19 +89,6 @@ Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2027.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge"> </div><img src='images/liter_milestones.jpg' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-  
-[Deep Face Restoration: A Survey]()
-
-**T. Wang**, K. Zhang, J. Deng, T. Lu, W. Liu, S. Zafeiriou
-
-ACM Computing Surveys (CSUR), 2026. 
-
-[**PDF**](https://arxiv.org/abs/2211.02831) [**Project**](https://github.com/TaoWangzj/Awesome-Face-Restoration)
-- A survey of deep face restoration.
-</div>
-</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge"> </div><img src='images/UniOwl.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -131,6 +118,19 @@ Proc. of the European Conference on Computer Vision (ECCV), 2026.
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge"> </div><img src='images/liter_milestones.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
+[Deep Face Restoration: A Survey]()
+
+**T. Wang**, K. Zhang, J. Deng, T. Lu, W. Liu, S. Zafeiriou
+
+ACM Computing Surveys (CSUR), 2026. 
+
+[**PDF**](https://arxiv.org/abs/2211.02831) [**Project**](https://github.com/TaoWangzj/Awesome-Face-Restoration)
+- A survey of deep face restoration.
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge"> </div><img src='images/MOERL.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
