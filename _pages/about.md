@@ -89,6 +89,9 @@ Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2027.
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge"> </div><img src='liter_milestones.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
 [Deep Face Restoration: A Survey]()
 
 **T. Wang**, K. Zhang, J. Deng, T. Lu, W. Liu, S. Zafeiriou
