@@ -75,8 +75,19 @@ I am interested in several topics in computer vision and machine learning. Speci
 <span class="anchor" id="projects"></span>
 # Projects 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge"> </div><img src='images/liter_milestones.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge"> </div><img src='images/tpami.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
+
+[Deep Image Restoration: A Survey]()
+
+**T. Wang**, R. Zhu, K. Zhang, J. Pan, S. Zhou, T. Lu, W. Liu, L. Wang
+
+Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2027. 
+
+[**PDF**]() [**Project**](https://github.com/TaoWangzj/Awesome-Face-Restoration)
+- A survey of deep image restoration.
+</div>
+</div>
 
 [Deep Face Restoration: A Survey]()
 
