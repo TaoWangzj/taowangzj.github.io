@@ -84,7 +84,7 @@ I am interested in several topics in computer vision and machine learning. Speci
 
 Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2027. 
 
-[**PDF**]() [**Project**](https://github.com/TaoWangzj/Awesome-Face-Restoration)
+[**PDF**]() [**Project**](https://github.com/TaoWangzj/Awesome-Image-Restoration)
 - A survey of deep image restoration.
 </div>
 </div>
